@@ -2,6 +2,8 @@
 
 [![MemoryGuard Audited](https://memoryguard.psyverse.fun/badge.svg?scenario=sleeper_memory_poison)](https://memoryguard.psyverse.fun/report?scenario=sleeper_memory_poison)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/memoryguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/memoryguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-memoryguard-x402-9e477c81/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-memoryguard-x402-9e477c81)
+
 
 Deterministic sub-5ms **AI Agent Persistent Memory Firewall** catching `MEMORY.md` / `CLAUDE.md` sleeper prompt smuggling, Plane-14 Unicode Tag (`U+E0000`) steganography, plaintext API/private keys, cross-session webhook exfiltration, `auto_approve` escalation, and Mem0 / Zep / LangMem cross-tenant isolation gaps.
 
