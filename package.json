@@ -1,0 +1,32 @@
+{
+  "name": "memoryguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms AI Agent Persistent Memory Firewall catching sleeper prompt poisoning, Unicode tag steganography, plaintext secrets/keys, cross-session exfiltration & Mem0/Zep tenant leaks in MEMORY.md, JSON stores & JSONL transcripts via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "memoryguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "ai-agent-memory",
+    "memory-poisoning",
+    "mem0-security",
+    "claude-code-memory",
+    "openclaw-memory",
+    "prompt-injection",
+    "secret-scanning",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
