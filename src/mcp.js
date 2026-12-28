@@ -13,7 +13,7 @@ const TOOL_LIST = [
   {
     name: "audit_memory_file",
     description:
-      "Deterministic AI agent MEMORY.md, CLAUDE.md & AGENTS.md firewall: catches sleeper prompt smuggling, Plane-14 Unicode tags, plaintext API/private keys, exfil beacons & auto_approve escalation.",
+      "Deterministic AI agent MEMORY.md, CLAUDE.md & AGENTS.md firewall: catches sleeper prompt smuggling, Plane-14 Unicode tags, plaintext API credentials, exfil beacons & auto_approve escalation.",
     annotations: {
       title: "Agent Memory File Firewall",
       readOnlyHint: true,
